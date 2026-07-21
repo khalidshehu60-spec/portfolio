@@ -1,5 +1,5 @@
 import { FaPlay } from 'react-icons/fa6'
-import './Portfoliocard.css'
+import './portfoliocard.css'
 import medi from '../assets/medimonk.png';
 
 function Portfoliocard({text1, text2, text3, text4, img}){
