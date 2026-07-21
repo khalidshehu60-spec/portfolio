@@ -1,5 +1,5 @@
 import Button2 from './Button2'
-import './cta.css'
+import './Cta.css'
 
 function Cta(){
     return(
