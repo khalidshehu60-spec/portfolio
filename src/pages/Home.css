@@ -1,0 +1,172 @@
+.first-service-section{
+    margin-top: 3em;
+}
+.section-main{
+    font-weight: 500;
+}
+.yellow{
+    color: #ffa900;
+    font-style: italic;
+}
+.bot2{
+    float: right;
+    margin-top: 30px;
+}
+.all-services{
+  display: flex;
+  height: 45px;
+  justify-content: space-between;
+  margin-bottom: 8em;
+  
+}
+
+.me1{
+    background-color: #3d5c48;
+}
+.khalid2{
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: -100px;
+}
+
+.port-section{
+    background-color: rgb(238, 238, 238);
+    margin: -0px -30px;
+    padding: 30px 20px;
+}
+.port-project{
+    font-size: 16px;
+}
+
+.port-cards{
+    display: flex;
+    flex-direction: column;
+    gap:  30px;
+    margin: 70px 0px;
+}
+
+.home-last{
+    text-align: center;
+    margin: 100px 00px;
+}
+.edu-project{
+    margin-bottom: 100px;
+}
+.education-container{
+    background-color: rgb(245, 244, 244);
+    border: 1px solid rgb(209, 209, 209);
+    text-align: left;
+    padding: 20px;
+    border-radius: 30px;
+    width: 100%;
+    max-width: 300px;
+    font-size: smaller;
+}
+.edu-box{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+.education-container > h1{
+    border-bottom: solid 1px rgb(177, 177, 177);
+    text-align: center;
+}
+
+
+.school{
+    border-left: solid 5px rgb(177, 177, 177);
+    
+    padding: 10px;
+    margin-bottom: 20px;
+}
+.school > p{
+    color:rgb(77, 76, 76);
+}
+.school > h2{
+    margin: -10px 0px;
+}
+
+
+.pricing-section{
+    background-color: #2b4d37;
+    margin: 0px -30.5px;
+    padding: 20px;
+}
+.price-project{
+    margin-bottom: 100px;
+}
+.pricing-box{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    
+}
+.mainbox{
+    background-color: #ffa900;
+    border-radius: 30px;
+    width: 80%;
+    max-width: 500px;
+    padding: 30px;
+    font-size: larger;
+}
+.mainbox > div{
+    color: #ffffff;
+}
+.mainbox > div >h1{
+    color: #ffa900;
+    font-size: 30px;
+}
+.naira-price{
+    color: white;
+    font-weight: 100;
+    font-size: 20px;
+}
+.second-box{
+    background-color: #2b4d37;
+    padding: 5px 10px;
+}
+.mainbox2{
+    background-color: #3d5c48;
+    border-radius: 30px;
+    width: 80%;
+    max-width: 500px;
+    padding: 30px;
+    font-size: larger;
+}
+.mainbox2 > div{
+    color: #ffffff;
+}
+.mainbox2 > div >h1{
+    color: #ffa900;
+    font-size: 30px;
+}
+.pricing-section > h2{
+    color: white;
+    font-weight: 100;
+    font-style: italic;
+    margin-top: 30px;
+}
+.con-section{
+    margin: 100px 0px;
+    font-size: large;
+}
+.con-btn{
+    color: #ffa900;
+}
+.con-icon{
+    background-color: #ffa900;
+    color: #2b4d37;
+    padding: 10px;
+    border-radius: 30px;
+    font-size: 20px;
+    margin-bottom: -10px;
+}
+.conme-btn{
+    margin-top: 50px;
+}
+
+
+
+

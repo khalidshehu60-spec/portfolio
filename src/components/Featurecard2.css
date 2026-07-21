@@ -1,0 +1,23 @@
+.featurecard-container{
+    background-color: #fffdfd;
+    padding: 20px;
+    border: solid 1px rgb(172, 164, 141);
+    border-radius: 20px;
+    margin-top: 20px;
+    height: 100%;
+    min-height: 230px;
+
+}
+.feature-icons{
+    background-color: #2b4d37;
+    border-radius: 50px;
+    color: #ffbf00;
+    font-weight: bolder;
+    padding: 10px 15px;
+    font-size: 40px;
+
+    
+}
+.feature-details{
+    position: initial;
+}

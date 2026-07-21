@@ -1,0 +1,9 @@
+.port-container{
+    background-color: white;
+    padding: 20px;
+}
+.port-img{
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+}

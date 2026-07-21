@@ -1,0 +1,51 @@
+.footer{
+    color: #2b4d37;
+    font-weight: 500;
+}
+.f-first-box{
+    border-bottom: #c0bfbf solid 1px;
+}
+.f-box{
+    width: 100%;
+    max-width: 400px;
+}
+.flast{
+    background-color: #2b4d37;
+    color: white;
+    margin: 00px -30.5px;
+    margin-bottom: -100px;
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 6px;
+
+}
+.fotnav{
+    color: #ffa900;
+    font-size: larger;
+   
+}
+.fbtn{
+    display: flex;
+    margin-bottom: 20px;
+    margin: 20px -20px;
+}
+.fbox2{
+    height: 40px;
+    border: none;
+    background-color: #dddcdc;
+    width: 250px;
+    border-radius: 30px;
+    color: #969595;
+    text-align: center;
+}
+.fbox1{
+    border: none;
+    background-color: white;
+    
+}
+.footerbox{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}

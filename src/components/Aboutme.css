@@ -1,0 +1,21 @@
+.me{
+    margin-top: 200px;
+    background-color: #2b4d37;
+    margin: 200px -30.5px;
+    padding: 100px 20px; 
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 30px;
+}
+.khalid2{
+    width: 100%;
+  max-width: 400px;
+  max-height: fit-content;
+  height: auto;
+  display: block;
+  margin: -00px 0px;
+}
+.home-about-link{
+    margin-top: 50px;
+    
+}
