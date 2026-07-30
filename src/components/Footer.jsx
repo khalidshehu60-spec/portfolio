@@ -1,6 +1,6 @@
 import './Footer.css'
 import Button2 from './Button2';
-
+import { Link } from 'react-router-dom';
 function Footer(){
     return(
         <>
@@ -26,11 +26,13 @@ function Footer(){
             </div>
             <span >
                 <p className='fotnav'>Navigation</p>
-                <p href="">Home</p>
-                <p href="">About</p>
-                <p href="">Services</p>
-                <p href="">Projects</p>
-                <p href="">Blogs</p>
+                <div className='fot-links'>
+                 <Link to='/'>Home</Link>
+                 <Link to='/About'>About</Link>
+                 <Link to='/Services'>Services</Link>
+                 <Link to='/Project'>Projects</Link>
+                 <Link to='/'>Blogs</Link>
+                </div>
             </span>
             <div>
                 <p className='fotnav'>Contact</p>
@@ -44,8 +46,8 @@ function Footer(){
                     className='fbox2'
                      type="placholder"  value={'example@gmail.com'}/>
                     <button className='fbox1'> <Button2
-                text="submit" 
-                /></button>
+                    text="submit" 
+                    /></button>
                 </div>
             </div>
         </div>

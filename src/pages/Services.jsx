@@ -18,7 +18,7 @@ function Services(){
         <p>Home / services</p>
         </div>
         <section >
-            <div>
+            <div className='details22'>
                 <h2><span className="yello">-</span>services</h2>
                             <div className='bot2'>
                             </div>
@@ -27,7 +27,7 @@ function Services(){
                             </div>
             </div>
             <div className='service1'>
-                <div className='home-services'>
+                <div className='home-services33'>
                 <Featurecard
                     icon={<MdOutlineWeb className='feature-icon'/>}
                     text="Landing pages"
@@ -38,26 +38,31 @@ function Services(){
                     icon={<RiPagesFill className='feature-icon'/>}
                     text="Web Development"
                     text1="Modern, responsive websites built to help businesses establish a strong online presence."
+                    link="/servicedetails"
                 />
                 <Featurecard
                     icon={<BsShopWindow className='feature-icon'/>}
                     text="E-commerce stores"
                     text1="Secure online stores with payment integration and an easy-to-manage product catalog."
+                    link="/servicedetails"
                 />
                 <Featurecard
                     icon={<MdOutlineWeb className='feature-icon'/>}
                     text="Website Maintenance"
                     text1="Ongoing support and updates to keep your website running smoothly."
+                    link="/servicedetails"
                 />
                 <Featurecard
                     icon={<RiPagesFill className='feature-icon'/>}
                     text="Custom Web applications"
                     text1="Modern, responsive web applications built to help businesses establish a strong online presence."
+                    link="/servicedetails"
                 />
                 <Featurecard
                     icon={<BsShopWindow className='feature-icon'/>}
                     text="portfolio websites"
                     text1="Showcase your work effectively with professionally designed portfolio websites."
+                
                 />
             </div>
             </div>

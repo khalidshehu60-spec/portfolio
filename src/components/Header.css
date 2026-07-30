@@ -98,3 +98,38 @@
 .header-actions {
     display: none;
 }
+
+
+@media (min-width: 769px) {
+    .row {
+        padding: 20px 32px;
+        gap: 24px;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .nav {
+        position: static;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 24px;
+        background: transparent;
+        padding: 0;
+        opacity: 1;
+        pointer-events: auto;
+        transform: none;
+        box-shadow: none;
+    }
+
+    .nav a {
+        color: white;
+        padding: 0;
+    }
+
+    .header-actions {
+        display: flex;
+    }
+}

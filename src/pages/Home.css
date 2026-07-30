@@ -34,10 +34,15 @@
     margin: -0px -30px;
     padding: 30px 20px;
 }
-.port-project{
-    font-size: 16px;
+.section-main{
+    font-size: 20px;
 }
-
+.port-project{
+    font-size: 24px;
+}
+.bot2{
+    margin-top: -10px;
+}
 .port-cards{
     display: flex;
     flex-direction: column;
@@ -169,4 +174,69 @@
 
 
 
+@media(min-width: 769px){
+ .home-services{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+ }
+ .first-service-section{
+    font-size: 150%;
+ }
+ .first-service-section h1{
+    font-size: 200%;
+ }
+ .first-service-section h2{
+    font-size: 150%;
+ }
+ .me{
+    flex-direction: row-reverse;
+ }
+ .section-main h2{
+    font-size: x-large;
+ }
+ .section-main h1{
+    font-size: xx-large;
+ }
+ .section-main p{
+    font-size: large;
+ }
+ .khalid2{
+    max-width: 400px;
+    margin-bottom: -100px;
+}
+.port-cards{
+    flex-direction: row;
+}
+.port-project{
+    font-size: xx-large;
+}
+.edu-project{
+    font-size: xx-large;
 
+}
+.edu-box{
+    flex-direction: row;
+    gap: 50px;
+}
+.education-container{
+    font-size: 140%;
+    max-width: 450px;
+}
+.price-project{
+    font-size: xx-large;
+}
+.pricing-box{
+    flex-direction: row;
+    margin: 100px;
+}
+.pricing-section h2{
+    font-size: x-large;
+}
+.cons{
+    font-size: larger;
+}
+.cta{
+    font-size: x-large;
+}
+}

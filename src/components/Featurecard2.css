@@ -5,7 +5,8 @@
     border-radius: 20px;
     margin-top: 20px;
     height: 100%;
-    min-height: 230px;
+    min-height: 300px;
+    max-height: 300px;
 
 }
 .feature-icons{

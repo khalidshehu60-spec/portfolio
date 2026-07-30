@@ -26,6 +26,7 @@ function Home2(){
             <div className='bot2'>
                 <Button2
                 text="View all" 
+                link='/Services'
                 />
             </div>
              <div className='all-services'>
@@ -48,6 +49,7 @@ function Home2(){
                     text="E-commerce stores"
                     text1="Secure online stores with payment integration and an easy-to-manage product catalog."
                 />
+                
             </div>
         </section>
         <section className='me'>
@@ -72,6 +74,7 @@ function Home2(){
                  <div className='bot2'>
                 <Button2
                 text="View all" 
+                link='/Project'
                 />
             </div>
                 <div className='port-project' >
@@ -218,7 +221,7 @@ function Home2(){
             </section>
             <section className='con-section'>
                 <div>
-                    <div>
+                    <div className="cons">
                         <p><span className='con-btn'>—</span> Contact Me</p>
                         <h1>Let's Talk About <span className='con-btn'>Your Next Project</span></h1>
                         <p>

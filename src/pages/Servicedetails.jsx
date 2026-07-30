@@ -23,9 +23,9 @@ function Servicedetails() {
             </div>
             <h2>About Landing page service</h2>
             <p>I create modern, responsive landing pages tailored to your business goals. Whether you're launching a product, promoting a service, or running a marketing campaign, I build pages optimized for speed, user experience, and conversions.</p>
-            <h2>services I provide include:</h2>
+            <h1>services I provide include:</h1>
             <ul className='list'>
-            <li>Custom design and layout</li>
+              <li>Custom design and layout</li>
                 <li>Responsive design for all devices</li>
                 <li>Modern UI/UX</li>
                 <li>Social Media Integration</li>
@@ -40,7 +40,7 @@ function Servicedetails() {
             </div>
             <h2>Top 8 Industries I cover in Website Development</h2>
             <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus totam iure, earum perspiciatis autem similique suscipit explicabo iusto quaerat, natus ea unde inventore odit accusantium tempore debitis mollitia doloribus aperiam?</p>
-            <div>
+            <div className='featuress'>
                 <Featurecard2
                 icon={'01'}
                 text={'E-Commerce'}
@@ -61,6 +61,8 @@ function Servicedetails() {
                 text={'Education'}
                 text1={'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus totam iure, earum perspiciatis'}
                 />
+            </div>
+            <div className='featuress'>
                 <Featurecard2
                 icon={'05'}
                 text={'Finance'}

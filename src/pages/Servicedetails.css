@@ -17,9 +17,10 @@
     margin-bottom: 30px;
 }
 .ai{
+    display: block;
     width: 100%;
     max-height: fit-content;
-    margin-top: 0px;
+    margin: 0 auto;
     border-radius: 10px;
 }
 
@@ -60,4 +61,29 @@
     padding: 10px;
     border-radius: 20px;
     
+}
+@media (min-width: 769px) {
+    .service-details h2{
+        font-size: xx-large;
+    }
+    .service-details p{
+        font-size: larger;
+        margin-bottom: 100px;
+    }
+    .service-details h1{
+        font-size: large;
+    }
+    .list{
+        display: grid;
+        grid-template-columns: repeat(4, 6fr);
+    }
+    .web-img{
+        display: flex;
+        flex-direction: row-reverse;
+        gap: 30px;
+    }
+    .featuress{
+        display: flex;
+        gap: 30px;
+    }
 }
